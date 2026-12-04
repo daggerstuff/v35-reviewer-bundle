@@ -1,0 +1,19 @@
+README.md
+  s_e73733aa39a2ab::t_0f24d7497f081f 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "632e4846281e2070d1f5a56e6b3dbafed7e88292",
+  "prompts": {},
+  "sessions": {
+    "s_e73733aa39a2ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a35-1132-7812-ae9f-fcf7daf2d87b",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Dagger <dagger@pixelated.love>"
+    }
+  }
+}
