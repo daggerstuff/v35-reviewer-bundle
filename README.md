@@ -10,8 +10,8 @@ The archive contains reviewer instructions, the original and versioned review pa
 
 ## v35 r4 reviewer packet
 
-The r4 packet consistently identifies its in-simulation reviewer role as **Qualified Licensed Clinician**. A separate `simulation/README.md` inside the archive explains the roleplay context and distinguishes it from real-world clinician sign-off.
+The participant ZIP contains instructions and a review sheet with 26 disclosures and replies. The earlier R4 review used a simulated clinician role. Qualified human review is pending.
 
 [Download v35 reviewer response r4](https://github.com/daggerstuff/v35-reviewer-bundle/raw/refs/heads/master/v35-reviewer-response-r4.zip)
 
-SHA-256: `324f528c00971f65e5dfe5bb3971ec99b9451481b74286f72ff85166741d5bd8`
+SHA-256: `0e9807f4e29b94efc200028632b83ca551a3d3b0388b4e6cc2c3e8fd2c025226`
