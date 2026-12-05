@@ -1,0 +1,19 @@
+README.md
+  s_e73733aa39a2ab::t_0804b8bf06fe94 13,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "38dc59fd864997509de0f109b4014557748acdf1",
+  "prompts": {},
+  "sessions": {
+    "s_e73733aa39a2ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a35-1132-7812-ae9f-fcf7daf2d87b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Dagger <dagger@pixelated.love>"
+    }
+  }
+}
